@@ -1,8 +1,19 @@
 # 2026 Year in Review — `raviattrash-pro`
 
+[![2026 GitHub Wrapped Preview](./assets/preview.png)](https://raviattrash-pro.github.io/2026-year-in-review/)
+
 An interactive, static HTML showcase celebrating **30 new GitHub repositories created in 2026** (plus `daily_dsa` updated in 2026 = **31 active repos**), complete with S/A/B/C tier rankings, live demo links, build timeline, language analytics, instant search/filtering, and clickable project detail modals.
 
-> **Zero dependencies · Zero backend · Zero secrets · Ready for GitHub Pages.**
+> **Live Site:** https://raviattrash-pro.github.io/2026-year-in-review/  
+> **Zero dependencies · Zero backend · Zero secrets · GitHub Pages ready.**
+
+---
+
+## 2026 Wrapped Video (1080p · 75s)
+
+<video src="./assets/2026_github_wrapped.mp4" controls width="100%" poster="./assets/preview.png"></video>
+
+If the inline player does not render in your viewer, [**▶ Watch / Download `2026_github_wrapped.mp4`**](./assets/2026_github_wrapped.mp4) directly (`21.78 MB`, `1920×1080`, `30 fps`, H.264 + AAC).
 
 ---
 
