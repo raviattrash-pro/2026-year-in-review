@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>2026 Year in Review · raviattrash-pro</title>
-  <meta name="description" content="Interactive 2026 GitHub Year in Review for raviattrash-pro — 30 new repositories, 31 active projects, full S/A/B/C ranking, live demos, and build timeline." />
-  <meta property="og:title" content="2026 Year in Review · raviattrash-pro" />
-  <meta property="og:description" content="30 new GitHub repositories, 16+ live deployments, and a published npm AI kernel — interactive ranking & 2026 Wrapped video." />
+  <title>2022–2026 GitHub Review &amp; Archive · raviattrash-pro</title>
+  <meta name="description" content="Interactive multi-year GitHub review for raviattrash-pro (2022–2026) — 58 repositories, 20 GitHub Pages sites, Vercel/npm live demos, tier rankings, and year-by-year progress." />
+  <meta property="og:title" content="2026 Year in Review &amp; Multi-Year Archive · raviattrash-pro" />
+  <meta property="og:description" content="58 GitHub repositories across 2022–2026 with tier rankings, live GitHub Pages &amp; Vercel URLs, timeline, and 2026 Wrapped video." />
   <meta property="og:image" content="https://raviattrash-pro.github.io/2026-year-in-review/assets/preview.png" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -15,7 +15,7 @@
     :root {
       --bg: #070b14;
       --surface: rgba(17, 24, 39, 0.86);
-      --surface-2: rgba(15, 23, 42, 0.94);
+      --surface-2: rgba(15, 23, 42, 0.96);
       --border: rgba(148, 163, 184, 0.18);
       --border-hover: rgba(56, 189, 248, 0.55);
       --text: #f4f7fb;
@@ -41,7 +41,6 @@
       overflow-x: hidden;
     }
 
-    /* Ambient background */
     .bg-grid {
       position: fixed; inset: 0; z-index: 0; pointer-events: none;
       background-image:
@@ -58,14 +57,14 @@
 
     .container {
       position: relative; z-index: 1;
-      max-width: 1240px; margin: 0 auto; padding: 0 24px;
+      max-width: 1260px; margin: 0 auto; padding: 0 24px;
     }
 
     /* Nav */
     nav {
       position: sticky; top: 0; z-index: 40;
       backdrop-filter: blur(16px);
-      background: rgba(7, 11, 20, 0.78);
+      background: rgba(7, 11, 20, 0.8);
       border-bottom: 1px solid var(--border);
     }
     .nav-inner {
@@ -74,7 +73,7 @@
     }
     .brand {
       display: flex; align-items: center; gap: 10px;
-      font-weight: 800; font-size: 16px; letter-spacing: 0.04em;
+      font-weight: 800; font-size: 16px; letter-spacing: 0.03em;
       color: var(--text); text-decoration: none;
     }
     .brand-dot {
@@ -82,17 +81,18 @@
       background: linear-gradient(135deg, var(--cyan), var(--gold));
       box-shadow: 0 0 14px var(--cyan);
     }
-    .nav-links { display: flex; align-items: center; gap: 20px; }
+    .nav-links { display: flex; align-items: center; gap: 18px; }
     .nav-links a {
       color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600;
       transition: color 0.15s;
     }
     .nav-links a:hover { color: var(--text); }
+
     .btn {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 9px 16px; border-radius: 999px; font-size: 13px; font-weight: 700;
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 8px 15px; border-radius: 999px; font-size: 13px; font-weight: 700;
       text-decoration: none; border: 1px solid var(--border);
-      background: rgba(30, 41, 59, 0.75); color: var(--text);
+      background: rgba(30, 41, 59, 0.78); color: var(--text);
       cursor: pointer; transition: all 0.18s ease;
     }
     .btn:hover { border-color: var(--cyan); color: #fff; transform: translateY(-1px); }
@@ -106,8 +106,12 @@
       border-color: rgba(251, 191, 36, 0.45);
       color: #fde047;
     }
+    .btn-pages {
+      background: rgba(52, 211, 153, 0.12);
+      border-color: rgba(52, 211, 153, 0.4);
+      color: #6ee7b7;
+    }
 
-    /* Typography helpers */
     .grad {
       background: linear-gradient(110deg, #38bdf8 0%, #a78bfa 50%, #fbbf24 100%);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
@@ -115,9 +119,7 @@
     .mono { font-family: var(--mono); }
 
     /* Hero */
-    .hero {
-      padding: 84px 0 56px; text-align: center;
-    }
+    .hero { padding: 76px 0 46px; text-align: center; }
     .pill {
       display: inline-flex; align-items: center; gap: 8px;
       padding: 7px 16px; border-radius: 999px;
@@ -127,21 +129,21 @@
       letter-spacing: 0.12em; text-transform: uppercase;
     }
     .hero h1 {
-      font-size: clamp(44px, 7vw, 84px); font-weight: 900;
+      font-size: clamp(42px, 7vw, 82px); font-weight: 900;
       letter-spacing: -0.04em; line-height: 1.02; margin: 22px 0 18px;
     }
     .hero p {
-      max-width: 720px; margin: 0 auto; font-size: clamp(16px, 2.2vw, 20px);
+      max-width: 760px; margin: 0 auto; font-size: clamp(16px, 2vw, 19px);
       color: #b4c2d8;
     }
     .hero-actions {
-      display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 30px;
+      display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 28px;
     }
 
-    /* Stats Grid */
+    /* Stats */
     .stats {
       display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
-      gap: 16px; margin: 44px 0 20px;
+      gap: 15px; margin: 42px 0 16px;
     }
     .stat-card {
       background: var(--surface); border: 1px solid var(--border);
@@ -154,66 +156,75 @@
     .stat-sub { font-size: 12px; color: var(--muted); margin-top: 4px; }
 
     /* Sections */
-    section { padding: 56px 0; }
-    .sec-head { margin-bottom: 28px; }
+    section { padding: 52px 0; }
+    .sec-head { margin-bottom: 26px; }
     .sec-kicker {
       font-size: 12px; font-weight: 800; letter-spacing: 0.16em;
       text-transform: uppercase; color: var(--cyan);
     }
     .sec-title {
-      font-size: clamp(28px, 4vw, 42px); font-weight: 800;
+      font-size: clamp(28px, 4vw, 40px); font-weight: 800;
       letter-spacing: -0.025em; margin-top: 6px;
     }
 
-    /* Timeline */
-    .timeline {
+    .panel {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 24px;
+    }
+
+    /* Year Overview Cards */
+    .year-strip {
       display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
       gap: 14px;
     }
-    .tl-card {
+    .year-card {
       background: var(--surface); border: 1px solid var(--border);
-      border-radius: var(--radius); padding: 20px;
-      border-top: 4px solid var(--accent, var(--cyan));
+      border-radius: var(--radius); padding: 20px; cursor: pointer;
+      border-top: 4px solid var(--yc, var(--cyan));
+      transition: transform 0.18s, border-color 0.18s, box-shadow 0.18s;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
     }
-    .tl-mon { font-family: var(--mono); font-size: 12px; font-weight: 700; color: var(--accent, var(--cyan)); }
-    .tl-title { font-size: 18px; font-weight: 800; margin: 6px 0 12px; }
-    .tl-list { list-style: none; display: flex; flex-direction: column; gap: 6px; }
-    .tl-list li {
-      font-size: 13px; color: #cbd5e1; padding: 6px 10px;
-      background: rgba(30, 41, 59, 0.55); border-radius: 8px;
+    .year-card:hover {
+      transform: translateY(-3px); border-color: var(--yc, var(--cyan));
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+    .year-card-top { display: flex; justify-content: space-between; align-items: center; }
+    .year-num { font-size: 28px; font-weight: 900; color: var(--yc, var(--cyan)); }
+    .year-rank {
+      font-size: 11px; font-weight: 800; letter-spacing: 0.08em;
+      padding: 4px 10px; border-radius: 999px;
+      background: rgba(255,255,255,0.06); color: #e2e8f0;
+    }
+    .year-theme { font-size: 15px; font-weight: 700; color: #f8fafc; }
+    .year-desc { font-size: 13px; color: var(--muted); }
+    .year-foot {
+      display: flex; justify-content: space-between; font-family: var(--mono);
+      font-size: 12px; color: #cbd5e1; padding-top: 10px;
+      border-top: 1px solid rgba(148,163,184,0.12);
     }
 
-    /* Analytics */
-    .analytics-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 20px;
+    /* Year Tabs */
+    .year-tabs {
+      display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px;
     }
-    .panel {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: var(--radius); padding: 26px;
+    .year-tab {
+      padding: 10px 18px; border-radius: 12px; font-size: 14px; font-weight: 800;
+      border: 1px solid var(--border); background: var(--surface);
+      color: var(--muted); cursor: pointer; transition: all 0.16s ease;
+      font-family: var(--mono);
     }
-    .panel h3 { font-size: 19px; font-weight: 800; margin-bottom: 18px; }
-    .bar-row { margin-bottom: 16px; }
-    .bar-meta {
-      display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 7px;
+    .year-tab:hover { color: var(--text); border-color: rgba(148, 163, 184, 0.45); }
+    .year-tab.active {
+      background: linear-gradient(120deg, rgba(14,165,233,0.28), rgba(99,102,241,0.28));
+      border-color: var(--cyan); color: #fff;
+      box-shadow: 0 0 24px rgba(56, 189, 248, 0.18);
     }
-    .bar-track {
-      height: 11px; border-radius: 999px; background: rgba(30, 41, 59, 0.9); overflow: hidden;
-    }
-    .bar-fill { height: 100%; border-radius: 999px; }
-    .wave-item {
-      padding: 12px 14px; border-radius: 12px;
-      background: rgba(15, 23, 42, 0.72); border-left: 4px solid var(--accent, var(--cyan));
-      margin-bottom: 10px;
-    }
-    .wave-item strong { display: block; font-size: 14px; }
-    .wave-item span { font-family: var(--mono); font-size: 12px; color: var(--muted); }
 
     /* Filters */
     .controls {
       display: flex; flex-direction: column; gap: 14px;
       background: var(--surface); border: 1px solid var(--border);
-      border-radius: var(--radius); padding: 18px; margin-bottom: 24px;
+      border-radius: var(--radius); padding: 18px; margin-bottom: 22px;
     }
     .control-row {
       display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
@@ -227,7 +238,7 @@
     .search-input:focus { border-color: var(--cyan); }
     .chip-group { display: flex; flex-wrap: wrap; gap: 8px; }
     .chip {
-      padding: 7px 14px; border-radius: 999px; font-size: 12px; font-weight: 700;
+      padding: 7px 13px; border-radius: 999px; font-size: 12px; font-weight: 700;
       border: 1px solid var(--border); background: rgba(15, 23, 42, 0.75);
       color: var(--muted); cursor: pointer; transition: all 0.15s;
     }
@@ -237,7 +248,16 @@
     }
     .count-note { font-size: 13px; color: var(--muted); font-family: var(--mono); }
 
-    /* Project Grid */
+    /* Year Summary Banner inside Directory */
+    .year-banner {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 16px 20px; border-radius: 14px; margin-bottom: 20px;
+      background: rgba(15, 23, 42, 0.82); border: 1px solid rgba(56, 189, 248, 0.25);
+    }
+    .year-banner strong { color: #f8fafc; font-size: 16px; }
+    .year-banner span { color: var(--muted); font-size: 14px; }
+
+    /* Grid */
     .grid {
       display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
       gap: 18px;
@@ -245,7 +265,7 @@
     .card {
       background: var(--surface); border: 1px solid var(--border);
       border-radius: var(--radius); padding: 22px;
-      display: flex; flex-direction: column; justify-content: space-between; gap: 16px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
       cursor: pointer; transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
       position: relative; overflow: hidden;
     }
@@ -262,7 +282,7 @@
       display: flex; align-items: center; justify-content: space-between; gap: 8px;
     }
     .rank-badge {
-      font-weight: 900; font-size: 14px; padding: 4px 10px; border-radius: 8px;
+      font-weight: 900; font-size: 13px; padding: 4px 10px; border-radius: 8px;
       color: var(--tier-color, var(--cyan));
       background: rgba(15, 23, 42, 0.9);
       border: 1px solid var(--tier-color, var(--cyan));
@@ -273,7 +293,7 @@
       background: rgba(255, 255, 255, 0.06); color: #e2e8f0;
     }
     .card-title {
-      font-family: var(--mono); font-size: 19px; font-weight: 800;
+      font-family: var(--mono); font-size: 18px; font-weight: 800;
       color: #f8fafc; margin-top: 12px; word-break: break-word;
     }
     .card-desc {
@@ -281,22 +301,32 @@
       display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
     }
     .card-meta {
-      display: flex; flex-wrap: wrap; gap: 8px; font-size: 12px;
+      display: flex; flex-wrap: wrap; gap: 7px; font-size: 12px;
       color: var(--muted); font-family: var(--mono); margin-top: 10px;
     }
-    .meta-pill {
-      padding: 3px 9px; border-radius: 6px; background: rgba(30, 41, 59, 0.72);
-    }
+    .meta-pill { padding: 3px 9px; border-radius: 6px; background: rgba(30, 41, 59, 0.72); }
+    .meta-year { color: #fde68a; background: rgba(251, 191, 36, 0.12); }
     .card-actions {
       display: flex; flex-wrap: wrap; gap: 8px;
       padding-top: 12px; border-top: 1px solid rgba(148, 163, 184, 0.12);
     }
-    .card-actions .btn { padding: 7px 12px; font-size: 12px; }
+    .card-actions .btn { padding: 6px 12px; font-size: 12px; }
+
+    /* Analytics */
+    .analytics-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+    }
+    .panel h3 { font-size: 19px; font-weight: 800; margin-bottom: 18px; }
+    .bar-row { margin-bottom: 15px; }
+    .bar-meta { display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 7px; }
+    .bar-track { height: 11px; border-radius: 999px; background: rgba(30, 41, 59, 0.9); overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 999px; }
 
     /* Modal */
     .modal-backdrop {
       position: fixed; inset: 0; z-index: 100;
-      background: rgba(3, 6, 14, 0.8); backdrop-filter: blur(8px);
+      background: rgba(3, 6, 14, 0.82); backdrop-filter: blur(8px);
       display: none; align-items: center; justify-content: center; padding: 20px;
     }
     .modal-backdrop.open { display: flex; }
@@ -305,11 +335,6 @@
       background: var(--surface-2); border: 1px solid rgba(56, 189, 248, 0.4);
       border-radius: 22px; padding: 30px; position: relative;
       box-shadow: 0 30px 90px rgba(0, 0, 0, 0.65);
-      animation: popIn 0.18s ease;
-    }
-    @keyframes popIn {
-      from { opacity: 0; transform: scale(0.95) translateY(8px); }
-      to { opacity: 1; transform: scale(1) translateY(0); }
     }
     .modal-close {
       position: absolute; top: 18px; right: 18px;
@@ -319,8 +344,7 @@
     }
     .modal-close:hover { border-color: var(--cyan); }
     .modal h2 {
-      font-family: var(--mono); font-size: 28px; font-weight: 900; margin: 14px 0 10px;
-      word-break: break-word;
+      font-family: var(--mono); font-size: 26px; font-weight: 900; margin: 14px 0 10px; word-break: break-word;
     }
     .modal p { font-size: 15px; color: #cbd5e1; line-height: 1.65; }
     .modal-highlight {
@@ -329,17 +353,14 @@
       font-size: 14px; color: #bae6fd;
     }
     .modal-kv {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
       gap: 10px; margin: 18px 0;
     }
-    .kv-box {
-      background: rgba(30, 41, 59, 0.65); border-radius: 12px; padding: 12px 14px;
-    }
+    .kv-box { background: rgba(30, 41, 59, 0.65); border-radius: 12px; padding: 12px 14px; }
     .kv-k { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); }
     .kv-v { font-family: var(--mono); font-size: 14px; font-weight: 700; margin-top: 4px; color: #f8fafc; }
     .modal-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
 
-    /* Footer */
     footer {
       border-top: 1px solid var(--border); padding: 36px 0 56px;
       text-align: center; color: var(--muted); font-size: 14px;
@@ -353,8 +374,8 @@
     }
 
     @media (max-width: 720px) {
-      .nav-links a { display: none; }
-      .hero { padding: 56px 0 36px; }
+      .nav-links a:not(.btn) { display: none; }
+      .hero { padding: 52px 0 32px; }
       .modal { padding: 22px; }
     }
   </style>
@@ -368,13 +389,13 @@
     <div class="container nav-inner">
       <a class="brand" href="#top">
         <span class="brand-dot"></span>
-        <span>raviattrash-pro <span style="color:var(--muted); font-weight:500;">/ 2026</span></span>
+        <span>raviattrash-pro <span style="color:var(--muted); font-weight:500;">/ 2022–2026</span></span>
       </a>
       <div class="nav-links">
-        <a href="#timeline">Timeline</a>
-        <a href="#analytics">Analytics</a>
-        <a href="#projects">All 31 Projects</a>
-        <a class="btn btn-primary" href="https://github.com/raviattrash-pro?tab=repositories" target="_blank" rel="noopener">GitHub Profile ↗</a>
+        <a href="#wrapped-video">2026 Video</a>
+        <a href="#year-ranking">Year Ranking</a>
+        <a href="#projects">All 58 Repos</a>
+        <a class="btn btn-primary" href="https://github.com/raviattrash-pro?tab=repositories" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </div>
   </nav>
@@ -382,45 +403,44 @@
   <main id="top" class="container">
     <!-- HERO -->
     <header class="hero">
-      <span class="pill">★ 2026 Developer Year in Review ★</span>
+      <span class="pill">★ 5-Year Developer Archive · 2022–2026 ★</span>
       <h1><span class="grad">2026</span><br />GitHub Wrapped</h1>
       <p>
-        From a <strong>7 KB HTML resume</strong> on January 1 to <strong>30 new repositories</strong>,
-        <strong>16+ live deployments</strong>, full-stack ERPs, real-time WebRTC chat, 3D cultural experiences,
-        and a published <strong>npm AI kernel</strong>. Click any project to inspect details and open its repo or live demo.
+        Explore every project built by <strong>raviattrash-pro</strong> across <strong>2022–2026</strong> —
+        <strong>58 repositories</strong>, <strong>20 GitHub Pages sites</strong>, Vercel &amp; custom-domain deployments,
+        and a published <strong>npm AI kernel</strong>. Switch years below to inspect rankings, details, and direct live links.
       </p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#projects">Explore All 31 Projects ↓</a>
+        <a class="btn btn-primary" href="#projects">Browse Projects by Year ↓</a>
         <a class="btn" href="#wrapped-video">▶ Watch 2026 Video</a>
         <a class="btn btn-gold" href="https://www.npmjs.com/package/grandmaster-dev" target="_blank" rel="noopener">★ #1 grandmaster-dev (npm) ↗</a>
-        <a class="btn" href="https://github.com/raviattrash-pro" target="_blank" rel="noopener">View GitHub Profile ↗</a>
       </div>
 
       <div class="stats">
         <div class="stat-card">
-          <div class="stat-num" style="color:var(--cyan);">30</div>
-          <div class="stat-label">New Repos in 2026</div>
-          <div class="stat-sub">Jan 1 – Dec 19, 2026</div>
+          <div class="stat-num" style="color:var(--cyan);">58</div>
+          <div class="stat-label">Total Repositories</div>
+          <div class="stat-sub">2022 through Dec 2026</div>
         </div>
         <div class="stat-card">
-          <div class="stat-num" style="color:var(--violet);">31</div>
-          <div class="stat-label">Active 2026 Repos</div>
-          <div class="stat-sub">Includes daily_dsa (Java)</div>
+          <div class="stat-num" style="color:var(--gold);">31</div>
+          <div class="stat-label">Created in 2026</div>
+          <div class="stat-sub">Record shipping year</div>
         </div>
         <div class="stat-card">
-          <div class="stat-num" style="color:var(--green);">16+</div>
-          <div class="stat-label">Live Deployments</div>
-          <div class="stat-sub">Vercel · GH Pages · npm · Domain</div>
+          <div class="stat-num" style="color:var(--green);">20</div>
+          <div class="stat-label">GitHub Pages Sites</div>
+          <div class="stat-sub">Live direct URLs included</div>
         </div>
         <div class="stat-card">
-          <div class="stat-num" style="color:var(--gold);">57</div>
-          <div class="stat-label">Total Public Repos</div>
-          <div class="stat-sub">Lifetime GitHub catalog</div>
+          <div class="stat-num" style="color:var(--violet);">12+</div>
+          <div class="stat-label">Vercel / Domain Apps</div>
+          <div class="stat-sub">Plus 1 published npm pkg</div>
         </div>
         <div class="stat-card">
-          <div class="stat-num" style="color:var(--rose);">1</div>
-          <div class="stat-label">Published npm Pkg</div>
-          <div class="stat-sub">grandmaster-dev</div>
+          <div class="stat-num" style="color:var(--rose);">5</div>
+          <div class="stat-label">Years Shipped</div>
+          <div class="stat-sub">Unbroken 2022–2026 streak</div>
         </div>
       </div>
     </header>
@@ -439,160 +459,83 @@
       </div>
     </section>
 
-    <!-- TIMELINE -->
-    <section id="timeline">
+    <!-- YEAR-BY-YEAR RANKING -->
+    <section id="year-ranking">
       <div class="sec-head">
-        <div class="sec-kicker">Evolution</div>
-        <h2 class="sec-title">2026 Build <span class="grad">Timeline</span></h2>
+        <div class="sec-kicker">5-Year Progression</div>
+        <h2 class="sec-title">Year-by-Year <span class="grad">Ranking</span></h2>
       </div>
-      <div class="timeline">
-        <div class="tl-card" style="--accent:#38bdf8;">
-          <div class="tl-mon">JAN – MAR</div>
-          <div class="tl-title">Foundations</div>
-          <ul class="tl-list">
-            <li>Resume_ATS_compliant</li>
-            <li>Library_App</li>
-            <li>chit_fund_management</li>
-            <li>daily_dsa (Java)</li>
-          </ul>
-        </div>
-        <div class="tl-card" style="--accent:#818cf8;">
-          <div class="tl-mon">APRIL</div>
-          <div class="tl-title">Full-Stack Leap</div>
-          <ul class="tl-list">
-            <li>vps (School ERP)</li>
-            <li>Admin_VPS</li>
-            <li>thinkswipe (PWA)</li>
-            <li>Spring Boot + JWT</li>
-          </ul>
-        </div>
-        <div class="tl-card" style="--accent:#34d399;">
-          <div class="tl-mon">MAY – AUG</div>
-          <div class="tl-title">Cloud &amp; Real-Time</div>
-          <ul class="tl-list">
-            <li>TrustLocker (AES-GCM)</li>
-            <li>nexus-chat (WebRTC)</li>
-            <li>giftingapp (live domain)</li>
-            <li>deshvibes-status-maker</li>
-          </ul>
-        </div>
-        <div class="tl-card" style="--accent:#fbbf24;">
-          <div class="tl-mon">SEP – NOV</div>
-          <div class="tl-title">AI &amp; FinTech Peak</div>
-          <ul class="tl-list">
-            <li>grandmaster-dev (npm)</li>
-            <li>codeflow-studio</li>
-            <li>marketpulse-terminal</li>
-            <li>shagun-tracker · vibe-to-prod</li>
-          </ul>
-        </div>
-        <div class="tl-card" style="--accent:#fb7185;">
-          <div class="tl-mon">DECEMBER</div>
-          <div class="tl-title">3D &amp; Arcade Finale</div>
-          <ul class="tl-list">
-            <li>utsav-invite (3D Studio)</li>
-            <li>uber-clone (Leaflet)</li>
-            <li>toon-multiverse-arcade-</li>
-            <li>stock-trading-copilot</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ANALYTICS -->
-    <section id="analytics">
-      <div class="sec-head">
-        <div class="sec-kicker">Analytics</div>
-        <h2 class="sec-title">Languages &amp; <span class="grad">Product Waves</span></h2>
-      </div>
-      <div class="analytics-grid">
-        <div class="panel">
-          <h3>Primary Languages (31 Active Repos)</h3>
-          <div class="bar-row">
-            <div class="bar-meta"><span>JavaScript</span><span class="mono" style="color:#fbbf24;">15 repos (48%)</span></div>
-            <div class="bar-track"><div class="bar-fill" style="width:48%; background:#fbbf24;"></div></div>
-          </div>
-          <div class="bar-row">
-            <div class="bar-meta"><span>TypeScript</span><span class="mono" style="color:#38bdf8;">8 repos (26%)</span></div>
-            <div class="bar-track"><div class="bar-fill" style="width:26%; background:#38bdf8;"></div></div>
-          </div>
-          <div class="bar-row">
-            <div class="bar-meta"><span>HTML / Vanilla Web</span><span class="mono" style="color:#fb7185;">5 repos (16%)</span></div>
-            <div class="bar-track"><div class="bar-fill" style="width:16%; background:#fb7185;"></div></div>
-          </div>
-          <div class="bar-row">
-            <div class="bar-meta"><span>Java (Spring Boot / DSA)</span><span class="mono" style="color:#a78bfa;">3 repos (10%)</span></div>
-            <div class="bar-track"><div class="bar-fill" style="width:10%; background:#a78bfa;"></div></div>
-          </div>
-        </div>
-        <div class="panel">
-          <h3>Five Major Waves of 2026</h3>
-          <div class="wave-item" style="--accent:#fbbf24;">
-            <strong>Indian FinTech &amp; Cultural Tech</strong>
-            <span>marketpulse · shagun-tracker · zengullak · utsav · deshvibes</span>
-          </div>
-          <div class="wave-item" style="--accent:#38bdf8;">
-            <strong>AI &amp; Developer Productivity</strong>
-            <span>grandmaster-dev (npm) · vibe-to-prod · codeflow-studio</span>
-          </div>
-          <div class="wave-item" style="--accent:#a78bfa;">
-            <strong>Enterprise &amp; Real-Time Platforms</strong>
-            <span>vps ERP · Admin_VPS · nexus-chat · societyConnect · OmniSaaS</span>
-          </div>
-          <div class="wave-item" style="--accent:#34d399;">
-            <strong>Security &amp; Offline-First Vaults</strong>
-            <span>tuck-vault · TrustLocker · secureimageresizer</span>
-          </div>
-          <div class="wave-item" style="--accent:#fb7185;">
-            <strong>Interactive Games &amp; Simulations</strong>
-            <span>toon-multiverse-arcade · uber-clone · thinkswipe</span>
-          </div>
-        </div>
-      </div>
+      <div class="year-strip" id="yearStrip"></div>
     </section>
 
     <!-- PROJECTS -->
     <section id="projects">
       <div class="sec-head">
         <div class="sec-kicker">Complete Ranked Directory</div>
-        <h2 class="sec-title">All 31 <span class="grad">2026 Projects</span></h2>
+        <h2 class="sec-title">Browse Projects <span class="grad">by Year</span></h2>
       </div>
+
+      <div class="year-tabs" id="yearTabs"></div>
+      <div class="year-banner" id="yearBanner"></div>
 
       <div class="controls">
         <div class="control-row">
-          <input id="searchInput" class="search-input" type="search" placeholder="Search by name, tech, keyword (e.g. Spring Boot, npm, wedding, PWA)..." />
-          <span id="resultCount" class="count-note">31 / 31 projects</span>
+          <input id="searchInput" class="search-input" type="search" placeholder="Search by repo name, stack, keyword, or year..." />
+          <span id="resultCount" class="count-note">0 projects</span>
         </div>
         <div class="control-row">
           <div class="chip-group" id="tierFilters">
             <button class="chip active" data-tier="ALL">All Tiers</button>
-            <button class="chip" data-tier="S">🏆 S-Tier (6)</button>
-            <button class="chip" data-tier="A">🥇 A-Tier (8)</button>
-            <button class="chip" data-tier="B">🥈 B-Tier (11)</button>
-            <button class="chip" data-tier="C">🥉 C-Tier (6)</button>
-            <button class="chip" data-tier="LIVE">● Live Deployed</button>
+            <button class="chip" data-tier="S">🏆 S-Tier</button>
+            <button class="chip" data-tier="A">🥇 A-Tier</button>
+            <button class="chip" data-tier="B">🥈 B-Tier</button>
+            <button class="chip" data-tier="C">🥉 C-Tier</button>
+            <button class="chip" data-tier="PAGES">🟢 GitHub Pages</button>
+            <button class="chip" data-tier="LIVE">● Any Live URL</button>
           </div>
           <div class="chip-group" id="langFilters">
             <button class="chip active" data-lang="ALL">All Langs</button>
             <button class="chip" data-lang="TypeScript">TypeScript</button>
             <button class="chip" data-lang="JavaScript">JavaScript</button>
             <button class="chip" data-lang="Java">Java</button>
-            <button class="chip" data-lang="HTML">HTML / Web</button>
+            <button class="chip" data-lang="HTML">HTML / CSS / Web</button>
           </div>
         </div>
       </div>
 
       <div id="projectGrid" class="grid"></div>
     </section>
+
+    <!-- GROWTH ANALYTICS -->
+    <section id="analytics">
+      <div class="sec-head">
+        <div class="sec-kicker">Volume Growth</div>
+        <h2 class="sec-title">Repos Created <span class="grad">Per Year</span></h2>
+      </div>
+      <div class="analytics-grid">
+        <div class="panel">
+          <h3>Output Timeline (58 Total Repos)</h3>
+          <div id="yearBars"></div>
+        </div>
+        <div class="panel">
+          <h3>Highlights Across 5 Years</h3>
+          <div class="bar-row"><strong style="color:#fbbf24;">2026 (#1 Year):</strong> <span style="color:#cbd5e1;">31 repos, published npm AI kernel, 3D studios, FinTech &amp; full-stack ERPs.</span></div>
+          <div class="bar-row"><strong style="color:#a78bfa;">2025 (#2 Year):</strong> <span style="color:#cbd5e1;">14 repos, 10 GitHub Pages sites, Spring Boot + AI E-Commerce + Stock App.</span></div>
+          <div class="bar-row"><strong style="color:#38bdf8;">2022 (#3 Year):</strong> <span style="color:#cbd5e1;">7 repos, first Spring Boot + React full-stack apps (HomeRent, Bookstore).</span></div>
+          <div class="bar-row"><strong style="color:#34d399;">2023 (#4 Year):</strong> <span style="color:#cbd5e1;">5 repos, DSALGO 75-Day Challenge, ExpenseTracker &amp; food_App.</span></div>
+          <div class="bar-row"><strong style="color:#fb7185;">2024 (#5 Year):</strong> <span style="color:#cbd5e1;">1 focused release — My_Rent live on GitHub Pages.</span></div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
     <div class="container">
       <p>
-        Built as a snapshot of <strong>2026</strong> on <a href="https://github.com/raviattrash-pro" target="_blank" rel="noopener">github.com/raviattrash-pro</a>
-        · Prototypes build speed. Culture builds taste. DevTools multiply everything.
+        Complete 2022–2026 archive of <a href="https://github.com/raviattrash-pro" target="_blank" rel="noopener">github.com/raviattrash-pro</a>
+        · Every repo, GitHub Pages URL &amp; live link verified on 2026-12-19.
       </p>
-      <p style="margin-top:8px; font-size:12px;">Verified 2026-12-19 · Zero secrets · Static &amp; GitHub Pages ready.</p>
+      <p style="margin-top:8px; font-size:12px;">Zero secrets · Zero external runtime deps · Hosted on GitHub Pages.</p>
     </div>
   </footer>
 
@@ -603,6 +546,7 @@
       <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
         <span id="modalRank" class="rank-badge"></span>
         <span id="modalTier" class="tier-tag"></span>
+        <span id="modalYear" class="tier-tag" style="color:#fde68a;"></span>
       </div>
       <h2 id="modalTitle"></h2>
       <p id="modalDesc"></p>
@@ -617,197 +561,371 @@
   </div>
 
   <script>
+    const YEAR_META = {
+      2026: { rank: '#1 Year', color: '#fbbf24', theme: 'Peak Velocity · AI & FinTech',
+        summary: '31 new repos created (plus daily_dsa updated): published npm package, full-stack ERPs, real-time WebRTC chat, 3D studios & 6 GitHub Pages sites.' },
+      2025: { rank: '#2 Year', color: '#a78bfa', theme: 'Web Mastery & GH Pages Wave',
+        summary: '14 repos including 10 live GitHub Pages launches, Spring Boot trading/school backends, AI E-Commerce, Portfolio & family memory apps.' },
+      2022: { rank: '#3 Year', color: '#38bdf8', theme: 'The Origin Year',
+        summary: '7 inaugural repos launching the Spring Boot + React full-stack journey — HomeRent (Vercel + Pages), Bookstore & E-commerce.' },
+      2023: { rank: '#4 Year', color: '#34d399', theme: 'DSA & Core App Practice',
+        summary: '5 repos focused on problem-solving consistency (DSALGO_75Day_challange) and practical JS apps (ExpenseTracker, Resume_Builder, food_App).' },
+      2024: { rank: '#5 Year', color: '#fb7185', theme: 'Focused Rental Release',
+        summary: '1 targeted release — My_Rent, deployed live on GitHub Pages.' },
+    };
+
+    const GH = (n) => `https://github.com/raviattrash-pro/${n}`;
+    const GHP = (n) => `https://raviattrash-pro.github.io/${n}/`;
+
+    // All 58 verified GitHub repositories (2022–2026)
     const PROJECTS = [
-      // S-TIER
-      { rank: '#1', tier: 'S', name: 'grandmaster-dev', lang: 'JavaScript', pushed: '2026-10-26', category: 'AI DevTools',
-        github: 'https://github.com/raviattrash-pro/grandmaster-dev',
-        live: 'https://www.npmjs.com/package/grandmaster-dev', liveLabel: 'Open on npm',
-        highlight: 'Published npm package that multiplied the architecture & security quality of every subsequent 2026 project.',
-        desc: 'The Staff Architect, Principal Full-Stack & DevSecOps kernel for AI coding tools. Injects HLD/LLD, zero-trust security, REA reverse engineering, PWA engines, canary flags, and circuit breakers into Cursor, Claude Code, Antigravity, and Windsurf.' },
-      { rank: '#2', tier: 'S', name: 'codeflow-studio', lang: 'TypeScript', pushed: '2026-10-19', category: 'AI DevTools',
-        github: 'https://github.com/raviattrash-pro/codeflow-studio',
-        live: 'https://codeflow-studio-app.vercel.app', liveLabel: 'Live Demo',
-        highlight: 'Multi-service developer tool visualizing Spring Boot & React architecture, flows, and security posture.',
-        desc: 'Developer productivity platform for visualizing Spring Boot & React codebases, execution flows, architecture diagrams, dependencies, and security checks.' },
-      { rank: '#3', tier: 'S', name: 'marketpulse-terminal', lang: 'TypeScript', pushed: '2026-10-28', category: 'FinTech',
-        github: 'https://github.com/raviattrash-pro/marketpulse-terminal',
-        live: 'https://marketpulse-terminal.vercel.app', liveLabel: 'Live Demo',
-        highlight: 'Evolved from the single-file stock-trading-copilot prototype into a full Next.js/TypeScript financial PWA.',
-        desc: 'Next-generation Indian financial terminal & PWA copilot featuring real-time NSE/BSE intelligence, Smart Money Concepts (SMC), Benjamin Graham intrinsic valuations, IPO research & Aladdin-style advisory.' },
-      { rank: '#4', tier: 'S', name: 'vps', lang: 'JavaScript', pushed: '2026-04-18', category: 'Enterprise ERP',
-        github: 'https://github.com/raviattrash-pro/vps',
-        live: 'https://vps-flame-chi.vercel.app', liveLabel: 'Live Demo',
-        highlight: 'Full enterprise School Management ERP paired with a dedicated Admin_VPS portal.',
-        desc: 'Full-stack School Management ERP with React, Spring Boot, JWT security, role-based dashboards, academics, finance, attendance, and cloud deployment.' },
-      { rank: '#5', tier: 'S', name: 'nexus-chat', lang: 'TypeScript', pushed: '2026-08-14', category: 'Real-Time',
-        github: 'https://github.com/raviattrash-pro/nexus-chat',
-        live: 'https://nexus-chat-tawny.vercel.app', liveLabel: 'Live Demo',
-        highlight: 'Combines WebSockets, WebRTC signaling, Google OAuth, Spring Boot, and MongoDB in one PWA.',
-        desc: 'Real-time full-stack messaging platform with Spring Boot, WebSockets, Google OAuth, WebRTC call signaling, MongoDB, and PWA support.' },
-      { rank: '#6', tier: 'S', name: 'thinkswipe', lang: 'Java', pushed: '2026-04-21', category: 'EdTech / AI',
-        github: 'https://github.com/raviattrash-pro/thinkswipe',
-        live: 'https://thinkswipe.vercel.app', liveLabel: 'Live Demo',
-        highlight: 'Only 2026 repository with an external fork — swipe-based interview prep with AI evaluation.',
-        desc: 'Technical interview simulator with swipe-based DSA, System Design, and HR practice, AI evaluation, leaderboards, daily challenges, and PWA support.' },
-
-      // A-TIER
-      { rank: '#7', tier: 'A', name: 'shagun-tracker', lang: 'TypeScript', pushed: '2026-11-20', category: 'Culture × FinTech',
-        github: 'https://github.com/raviattrash-pro/shagun-tracker',
-        live: 'https://shagun-tracker-seven.vercel.app', liveLabel: 'Live Demo',
-        highlight: 'Turns traditional Indian wedding envelopes and paper diaries into a clean fintech ledger.',
-        desc: 'Modern digital wedding cash registry & reciprocity ledger designed for Indian wedding ceremonies, receptions, and family events.' },
-      { rank: '#8', tier: 'A', name: 'vibe-to-prod', lang: 'JavaScript', pushed: '2026-11-18', category: 'AI DevTools',
-        github: 'https://github.com/raviattrash-pro/vibe-to-prod',
-        live: null,
-        highlight: 'Automated production quality gates, DESIGN.md extraction, and vibe-security auditing.',
-        desc: 'Turn vibe-coded apps into production-ready software with pre-build customer simulation, security auditing, DESIGN.md extraction, and automated quality gates for Codex, Claude Code & Antigravity.' },
-      { rank: '#9', tier: 'A', name: 'tuck-vault', lang: 'TypeScript', pushed: '2026-10-22', category: 'Security / PWA',
-        github: 'https://github.com/raviattrash-pro/tuck-vault',
-        live: 'https://tuck-vault.vercel.app', liveLabel: 'Live Demo',
-        highlight: '100% offline-first Next.js 15 personal vault with Dexie.js + Supabase + Google OAuth 2.0.',
-        desc: 'Open-source personal vault & productivity space built with Next.js 15, Dexie.js (IndexedDB), Supabase, Tailwind CSS, PWA, and Google OAuth 2.0.' },
-      { rank: '#10', tier: 'A', name: 'giftingapp', lang: 'JavaScript', pushed: '2026-08-09', category: 'E-Commerce / AI',
-        github: 'https://github.com/raviattrash-pro/giftingapp',
-        live: 'https://www.louvionhampers.com', liveLabel: 'louvionhampers.com',
-        highlight: 'Deployed on a real custom production domain (louvionhampers.com).',
-        desc: 'AI-powered corporate gifting platform with relationship management, budget planning, personalized gift recommendations, and checkout workflows.' },
-      { rank: '#11', tier: 'A', name: 'TrustLocker', lang: 'JavaScript', pushed: '2026-05-28', category: 'Security',
-        github: 'https://github.com/raviattrash-pro/TrustLocker',
-        live: null,
-        highlight: 'AES-GCM encryption paired with nominee access, audit trails, and an automated Dead Man’s Switch.',
-        desc: 'Secure document vault with AES-GCM encryption, JWT authentication, nominee access, audit trails, and an automated Dead Man’s Switch.' },
-      { rank: '#12', tier: 'A', name: 'utsav-invite', lang: 'JavaScript', pushed: '2026-12-19', category: 'Culture × 3D UI',
-        github: 'https://github.com/raviattrash-pro/utsav-invite',
-        live: null,
-        highlight: 'Interactive 3D invitation studio with Haveli walkthroughs, foil scratch-to-reveal & Cartoon Studio.',
-        desc: 'Digital invitation studio for weddings, birthdays & celebrations with 9+ luxury themes, 3D parallax cards, QR venue badges, RSVP dashboard, video templates, and built-in Cartoon Studio.' },
-      { rank: '#13', tier: 'A', name: 'zengullak-', lang: 'JavaScript', pushed: '2026-10-26', category: 'FinTech / PWA',
-        github: 'https://github.com/raviattrash-pro/zengullak-',
-        live: null,
-        highlight: 'Blends 7 Japanese wealth secrets (Kakeibo, Kaizen, Mottainai) with Indian terracotta Gullak culture.',
-        desc: 'Tactile Apple-style wealth mindfulness PWA featuring 3D banknote & coin physics, terracotta clay Gullak, impulse purchase freezer, and mindful spending logs.' },
-      { rank: '#14', tier: 'A', name: 'deshvibes-status-maker', lang: 'JavaScript', pushed: '2026-08-14', category: 'Culture / Media',
-        github: 'https://github.com/raviattrash-pro/deshvibes-status-maker',
-        live: 'https://deshvibes-status-maker.vercel.app', liveLabel: 'Live Demo',
-        highlight: 'Supports localized greetings across 11 Indian languages with animated canvas export.',
-        desc: 'React web app to create 25-second animated WhatsApp statuses for National Days with localized greetings across 11 Indian languages, custom overlays, cropping, and music export.' },
-
-      // B-TIER
-      { rank: '#15', tier: 'B', name: 'uber-clone', lang: 'TypeScript', pushed: '2026-12-19', category: 'Simulation',
-        github: 'https://github.com/raviattrash-pro/uber-clone',
-        live: null,
-        highlight: 'Dual Rider & Driver Partner views, dark Leaflet maps, Nominatim geocoding, and Dockerfile.',
-        desc: 'Production-grade Uber clone built with React 19, TypeScript, Leaflet dark maps, dynamic pricing engine, safety toolkit, Web Audio chimes, and simulation accelerator.' },
-      { rank: '#16', tier: 'B', name: 'toon-multiverse-arcade-', lang: 'TypeScript', pushed: '2026-12-19', category: 'Games',
-        github: 'https://github.com/raviattrash-pro/toon-multiverse-arcade-',
-        live: null,
-        highlight: '5-in-1 retro arcade with Three.js visuals and 100% synthesized Web Audio chiptune sound.',
-        desc: '5-in-1 retro cartoon arcade featuring Shinchan, Doraemon, Kochikame, Kiteretsu, and the Dimensional Nexus Tournament with cutscenes and mobile touch gamepad.' },
-      { rank: '#17', tier: 'B', name: 'societyConnect', lang: 'JavaScript', pushed: '2026-05-23', category: 'Community',
-        github: 'https://github.com/raviattrash-pro/societyConnect',
-        live: 'https://society-connect-4lvz.vercel.app/', liveLabel: 'Live Demo',
-        highlight: 'Live community & residential society management portal.',
-        desc: 'Society Connect application designed for managing residential communities, communications, and operations.' },
-      { rank: '#18', tier: 'B', name: 'Admin_VPS', lang: 'JavaScript', pushed: '2026-04-12', category: 'Enterprise ERP',
-        github: 'https://github.com/raviattrash-pro/Admin_VPS',
-        live: 'https://admin-vps.vercel.app', liveLabel: 'Live Demo',
-        highlight: 'Dedicated admin dashboard companion for the VPS School ERP.',
-        desc: 'Administrative portal for the VPS School Management ERP deployed live on Vercel.' },
-      { rank: '#19', tier: 'B', name: 'chit_fund_management', lang: 'JavaScript', pushed: '2026-03-21', category: 'FinTech',
-        github: 'https://github.com/raviattrash-pro/chit_fund_management',
-        live: 'https://chit-fund-management-eight.vercel.app', liveLabel: 'Live Demo',
-        highlight: 'Digitized group savings and chit-fund tracking.',
-        desc: 'Web application to manage chit-fund groups, contributions, and payout tracking cleanly.' },
-      { rank: '#20', tier: 'B', name: 'OmniSaaS', lang: 'JavaScript', pushed: '2026-09-21', category: 'SaaS',
-        github: 'https://github.com/raviattrash-pro/OmniSaaS',
-        live: 'https://raviattrash-pro.github.io/OmniSaaS/', liveLabel: 'GitHub Pages',
-        highlight: 'Universal multi-vendor portal and revenue engine demo.',
-        desc: 'Multi-vendor portal and revenue engine demo hosted live on GitHub Pages.' },
-      { rank: '#21', tier: 'B', name: 'Hotel-Seating-Intelligence', lang: 'Java', pushed: '2026-05-25', category: 'Hospitality',
-        github: 'https://github.com/raviattrash-pro/Hotel-Seating-Intelligence',
-        live: null,
-        highlight: 'Java-based hospitality optimization and seating logic system.',
-        desc: 'Hotel Seating Intelligence backend & logic project built in Java.' },
-      { rank: '#22', tier: 'B', name: 'bp_monitoring_application', lang: 'JavaScript', pushed: '2026-05-23', category: 'HealthTech',
-        github: 'https://github.com/raviattrash-pro/bp_monitoring_application',
-        live: 'https://bp-dashboard-pi.vercel.app', liveLabel: 'Live Demo',
-        highlight: 'Clean health monitoring dashboard deployed on Vercel.',
-        desc: 'Blood pressure monitoring application & dashboard for tracking health readings.' },
-      { rank: '#23', tier: 'B', name: 'secureimageresizer', lang: 'TypeScript', pushed: '2026-06-25', category: 'Utility',
-        github: 'https://github.com/raviattrash-pro/secureimageresizer',
-        live: 'https://secureimageresizer.vercel.app', liveLabel: 'Live Demo',
-        highlight: 'Privacy-first client-side image resizing utility.',
-        desc: 'Secure TypeScript web utility for resizing images directly in the browser without uploading files.' },
-      { rank: '#24', tier: 'B', name: 'taskmanager', lang: 'JavaScript', pushed: '2026-05-22', category: 'Productivity',
-        github: 'https://github.com/raviattrash-pro/taskmanager',
-        live: 'https://taskmanager-black.vercel.app', liveLabel: 'Live Demo',
+      // ==================== 2026 (31 repos) ====================
+      { year: 2026, rank: '#1', tier: 'S', name: 'grandmaster-dev', lang: 'JavaScript', pushed: '2026-10-26', category: 'AI DevTools',
+        github: GH('grandmaster-dev'), live: 'https://www.npmjs.com/package/grandmaster-dev', liveLabel: 'npm Package',
+        highlight: 'Published on npm — injects HLD/LLD, zero-trust security & DevSecOps into AI coding tools.',
+        desc: 'The Staff Architect, Principal Full-Stack & DevSecOps kernel for Cursor, Claude Code, Antigravity, and Windsurf.' },
+      { year: 2026, rank: '#2', tier: 'S', name: 'codeflow-studio', lang: 'TypeScript', pushed: '2026-10-19', category: 'AI DevTools',
+        github: GH('codeflow-studio'), live: 'https://codeflow-studio-app.vercel.app', liveLabel: 'Live Demo',
+        highlight: 'Visualizes Spring Boot & React codebases, execution flows, architecture & security.',
+        desc: 'Developer productivity platform for visualizing Spring Boot & React architecture, dependencies, and security checks.' },
+      { year: 2026, rank: '#3', tier: 'S', name: 'marketpulse-terminal', lang: 'TypeScript', pushed: '2026-10-28', category: 'FinTech',
+        github: GH('marketpulse-terminal'), live: 'https://marketpulse-terminal.vercel.app', liveLabel: 'Live Demo',
+        highlight: 'Indian financial terminal & PWA with NSE/BSE intelligence, SMC & Graham valuations.',
+        desc: 'Next-generation Indian financial terminal & PWA copilot featuring Smart Money Concepts, IPO research & Aladdin advisory.' },
+      { year: 2026, rank: '#4', tier: 'S', name: 'vps', lang: 'JavaScript', pushed: '2026-04-18', category: 'Enterprise ERP',
+        github: GH('vps'), live: 'https://vps-flame-chi.vercel.app', liveLabel: 'Live Demo',
+        highlight: 'Full-stack School Management ERP with JWT security, RBAC, finance & attendance.',
+        desc: 'Full-stack School Management ERP built with React, Spring Boot, JWT security, role-based dashboards & cloud deployment.' },
+      { year: 2026, rank: '#5', tier: 'S', name: 'nexus-chat', lang: 'TypeScript', pushed: '2026-08-14', category: 'Real-Time',
+        github: GH('nexus-chat'), live: 'https://nexus-chat-tawny.vercel.app', liveLabel: 'Live Demo',
+        highlight: 'Real-time WebSockets + WebRTC signaling + Google OAuth + MongoDB PWA.',
+        desc: 'Real-time full-stack messaging platform with Spring Boot, WebSockets, Google OAuth, WebRTC call signaling & MongoDB.' },
+      { year: 2026, rank: '#6', tier: 'S', name: 'thinkswipe', lang: 'Java', pushed: '2026-04-21', category: 'EdTech / AI',
+        github: GH('thinkswipe'), live: 'https://thinkswipe.vercel.app', liveLabel: 'Live Demo',
+        highlight: 'Only 2026 repo with an external fork — swipe-based DSA & System Design prep.',
+        desc: 'Technical interview simulator with swipe-based DSA, System Design, and HR practice, AI evaluation, leaderboards & PWA.' },
+      { year: 2026, rank: '#7', tier: 'A', name: 'shagun-tracker', lang: 'TypeScript', pushed: '2026-11-20', category: 'Culture × FinTech',
+        github: GH('shagun-tracker'), live: 'https://shagun-tracker-seven.vercel.app', liveLabel: 'Live Demo',
+        highlight: 'Modern digital Indian wedding cash registry & reciprocity ledger.',
+        desc: 'Transforms traditional Indian wedding gift tracking into an intuitive fintech ledger with zero lost envelopes.' },
+      { year: 2026, rank: '#8', tier: 'A', name: 'vibe-to-prod', lang: 'JavaScript', pushed: '2026-11-18', category: 'AI DevTools',
+        github: GH('vibe-to-prod'),
+        highlight: 'Security auditing, DESIGN.md extraction & automated quality gates for AI apps.',
+        desc: 'Turns vibe-coded prototypes into production software for Codex, Claude Code & Antigravity.' },
+      { year: 2026, rank: '#9', tier: 'A', name: 'tuck-vault', lang: 'TypeScript', pushed: '2026-10-22', category: 'Security / PWA',
+        github: GH('tuck-vault'), live: 'https://tuck-vault.vercel.app', liveLabel: 'Live Demo',
+        highlight: '100% offline-first personal vault (Next.js 15, Dexie.js, Supabase, OAuth).',
+        desc: 'Open-source personal vault & productivity space built with Next.js 15, IndexedDB, Supabase, Tailwind & Google OAuth.' },
+      { year: 2026, rank: '#10', tier: 'A', name: 'giftingapp', lang: 'JavaScript', pushed: '2026-08-09', category: 'E-Commerce / AI',
+        github: GH('giftingapp'), live: 'https://www.louvionhampers.com', liveLabel: 'louvionhampers.com',
+        highlight: 'Live on a custom production domain (louvionhampers.com).',
+        desc: 'AI-powered corporate gifting platform with CRM, budget planning, personalized recommendations & checkout workflows.' },
+      { year: 2026, rank: '#11', tier: 'A', name: 'TrustLocker', lang: 'JavaScript', pushed: '2026-05-28', category: 'Security',
+        github: GH('TrustLocker'),
+        highlight: 'AES-GCM encrypted vault with nominee access & automated Dead Man’s Switch.',
+        desc: 'Secure document vault featuring AES-GCM encryption, JWT auth, nominee access, audit trails & Dead Man’s Switch.' },
+      { year: 2026, rank: '#12', tier: 'A', name: 'utsav-invite', lang: 'JavaScript', pushed: '2026-12-19', category: 'Culture × 3D UI',
+        github: GH('utsav-invite'),
+        highlight: '3D luxury Indian invite studio, Haveli walkthroughs & built-in Cartoon Studio.',
+        desc: 'Digital invitation studio with 9+ luxury themes, foil scratch reveals, QR venue badges, RSVP dashboard & video templates.' },
+      { year: 2026, rank: '#13', tier: 'A', name: 'zengullak-', lang: 'JavaScript', pushed: '2026-10-26', category: 'FinTech / PWA',
+        github: GH('zengullak-'),
+        highlight: 'Blends 7 Japanese wealth habits with Indian terracotta Gullak culture & 3D physics.',
+        desc: 'Wealth mindfulness PWA with Kakeibo/Kaizen/Mottainai principles, 3D coin physics & impulse-purchase freezer.' },
+      { year: 2026, rank: '#14', tier: 'A', name: 'deshvibes-status-maker', lang: 'JavaScript', pushed: '2026-08-14', category: 'Culture / Media',
+        github: GH('deshvibes-status-maker'), live: 'https://deshvibes-status-maker.vercel.app', liveLabel: 'Live Demo',
+        highlight: '25s animated WhatsApp statuses across 11 Indian languages with music export.',
+        desc: 'React app for creating National Day animated WhatsApp statuses with cropping, overlays & canvas video export.' },
+      { year: 2026, rank: '#15', tier: 'B', name: 'uber-clone', lang: 'TypeScript', pushed: '2026-12-19', category: 'Simulation',
+        github: GH('uber-clone'),
+        highlight: 'Dual Rider/Driver views, Leaflet dark maps, Nominatim geocoding & Docker.',
+        desc: 'Uber clone built with React 19, TypeScript, dynamic pricing, safety toolkit & Web Audio synthesized chimes.' },
+      { year: 2026, rank: '#16', tier: 'B', name: 'toon-multiverse-arcade-', lang: 'TypeScript', pushed: '2026-12-19', category: 'Games',
+        github: GH('toon-multiverse-arcade-'),
+        highlight: '5-in-1 retro cartoon arcade with Three.js & Web Audio chiptune synth.',
+        desc: 'Features Shinchan, Doraemon, Kochikame, Kiteretsu & Dimensional Nexus Tournament with touch gamepad.' },
+      { year: 2026, rank: '#17', tier: 'B', name: '2026-year-in-review', lang: 'HTML', pushed: '2026-12-19', category: 'Portfolio',
+        github: GH('2026-year-in-review'), pages: GHP('2026-year-in-review'),
+        highlight: 'This interactive 5-year review site + 1080p 2026 Wrapped MP4 video.',
+        desc: 'Static GitHub Pages showcase featuring all 58 repositories across 2022–2026, rankings, filters & embedded recap video.' },
+      { year: 2026, rank: '#18', tier: 'B', name: 'OmniSaaS', lang: 'JavaScript', pushed: '2026-09-21', category: 'SaaS',
+        github: GH('OmniSaaS'), pages: GHP('OmniSaaS'),
+        highlight: 'Universal multi-vendor portal & revenue engine hosted on GitHub Pages.',
+        desc: 'Multi-vendor SaaS portal and revenue engine demo live on GitHub Pages.' },
+      { year: 2026, rank: '#19', tier: 'B', name: 'societyConnect', lang: 'JavaScript', pushed: '2026-05-23', category: 'Community',
+        github: GH('societyConnect'), live: 'https://society-connect-4lvz.vercel.app/', liveLabel: 'Live Demo',
+        highlight: 'Live residential society management app on Vercel.',
+        desc: 'Community & society management web application deployed on Vercel.' },
+      { year: 2026, rank: '#20', tier: 'B', name: 'Admin_VPS', lang: 'JavaScript', pushed: '2026-04-12', category: 'Enterprise ERP',
+        github: GH('Admin_VPS'), live: 'https://admin-vps.vercel.app', liveLabel: 'Live Demo',
+        highlight: 'Admin companion portal for the VPS School ERP.',
+        desc: 'Administrative dashboard for the VPS School Management ERP live on Vercel.' },
+      { year: 2026, rank: '#21', tier: 'B', name: 'chit_fund_management', lang: 'JavaScript', pushed: '2026-03-21', category: 'FinTech',
+        github: GH('chit_fund_management'), live: 'https://chit-fund-management-eight.vercel.app', liveLabel: 'Live Demo',
+        highlight: 'Digitized chit-fund tracking & payout management.',
+        desc: 'Web app for managing chit-fund groups, contributions, and schedules.' },
+      { year: 2026, rank: '#22', tier: 'B', name: 'Hotel-Seating-Intelligence', lang: 'Java', pushed: '2026-05-25', category: 'Hospitality',
+        github: GH('Hotel-Seating-Intelligence'),
+        highlight: 'Java-based hospitality seating intelligence system.',
+        desc: 'Hospitality seating optimization and management logic written in Java.' },
+      { year: 2026, rank: '#23', tier: 'B', name: 'bp_monitoring_application', lang: 'JavaScript', pushed: '2026-05-23', category: 'HealthTech',
+        github: GH('bp_monitoring_application'), live: 'https://bp-dashboard-pi.vercel.app', liveLabel: 'Live Demo',
+        highlight: 'Health-tech blood pressure dashboard deployed on Vercel.',
+        desc: 'BP monitoring application and analytics dashboard.' },
+      { year: 2026, rank: '#24', tier: 'B', name: 'secureimageresizer', lang: 'TypeScript', pushed: '2026-06-25', category: 'Utility',
+        github: GH('secureimageresizer'), live: 'https://secureimageresizer.vercel.app', liveLabel: 'Live Demo',
+        highlight: 'Privacy-first client-side image resizer in TypeScript.',
+        desc: 'Resizes images securely in the browser without uploading files.' },
+      { year: 2026, rank: '#25', tier: 'B', name: 'taskmanager', lang: 'JavaScript', pushed: '2026-05-22', category: 'Productivity',
+        github: GH('taskmanager'), live: 'https://taskmanager-black.vercel.app', liveLabel: 'Live Demo',
         highlight: 'Focused task tracking web app live on Vercel.',
-        desc: 'Task management web application built for clean daily tracking and workflow clarity.' },
-      { rank: '#25', tier: 'B', name: 'Library_App', lang: 'JavaScript', pushed: '2026-03-21', category: 'Management',
-        github: 'https://github.com/raviattrash-pro/Library_App',
-        live: 'https://library-app-alpha-one.vercel.app', liveLabel: 'Live Demo',
-        highlight: 'Early 2026 full-stack shipping milestone deployed on Vercel.',
-        desc: 'Library management system web application deployed live on Vercel.' },
+        desc: 'Clean task management and productivity application.' },
+      { year: 2026, rank: '#26', tier: 'B', name: 'Library_App', lang: 'JavaScript', pushed: '2026-03-21', category: 'Management',
+        github: GH('Library_App'), live: 'https://library-app-alpha-one.vercel.app', liveLabel: 'Live Demo',
+        highlight: 'Early 2026 live deployment milestone.',
+        desc: 'Library management system web application deployed on Vercel.' },
+      { year: 2026, rank: '#27', tier: 'C', name: 'stock-trading-copilot', lang: 'HTML', pushed: '2026-12-19', category: 'FinTech Proto',
+        github: GH('stock-trading-copilot'),
+        highlight: 'Origin prototype that evolved into marketpulse-terminal.',
+        desc: 'Single-file HTML prototype uniting Investonomy value-investing rules, Varsity options concepts & position sizing.' },
+      { year: 2026, rank: '#28', tier: 'C', name: 'finance-dashboard', lang: 'HTML', pushed: '2026-06-21', category: 'FinTech Proto',
+        github: GH('finance-dashboard'), pages: GHP('finance-dashboard'),
+        highlight: 'Personal finance dashboard live on GitHub Pages.',
+        desc: 'Lightweight personal finance overview dashboard hosted on GitHub Pages.' },
+      { year: 2026, rank: '#29', tier: 'C', name: 'Habit-Tracker', lang: 'HTML', pushed: '2026-09-06', category: 'Productivity',
+        github: GH('Habit-Tracker'), pages: GHP('Habit-Tracker'),
+        highlight: 'Live on GitHub Pages (from master branch) — Glassmorphism UI, zero DB.',
+        desc: 'Minimalistic, kid-friendly habit tracking and task app with Glassmorphism UI saving progress locally.' },
+      { year: 2026, rank: '#30', tier: 'C', name: 'Daily-planner-', lang: 'HTML', pushed: '2026-08-05', category: 'Productivity',
+        github: GH('Daily-planner-'), pages: GHP('Daily-planner-'),
+        highlight: 'Browser-based daily planner live on GitHub Pages.',
+        desc: 'Simple, clean HTML daily planner deployed via GitHub Pages.' },
+      { year: 2026, rank: '#31', tier: 'C', name: 'Resume_ATS_compliant', lang: 'HTML', pushed: '2026-01-01', category: 'Career',
+        github: GH('Resume_ATS_compliant'), pages: GHP('Resume_ATS_compliant'),
+        highlight: 'Jan 1, 2026 — the very first repo of the year, live on GitHub Pages.',
+        desc: 'ATS-compliant HTML resume template created on New Year’s Day 2026.' },
 
-      // C-TIER + DAILY_DSA
-      { rank: '#26', tier: 'C', name: 'stock-trading-copilot', lang: 'HTML', pushed: '2026-12-19', category: 'FinTech Proto',
-        github: 'https://github.com/raviattrash-pro/stock-trading-copilot',
-        live: null,
-        highlight: 'Origin prototype that grew into the full TypeScript marketpulse-terminal.',
-        desc: 'Standalone single-file HTML prototype uniting Investonomy value-investing rules, Zerodha Varsity options concepts, and tactical position sizing.' },
-      { rank: '#27', tier: 'C', name: 'finance-dashboard', lang: 'HTML', pushed: '2026-06-21', category: 'FinTech Proto',
-        github: 'https://github.com/raviattrash-pro/finance-dashboard',
-        live: 'https://raviattrash-pro.github.io/finance-dashboard/', liveLabel: 'GitHub Pages',
-        highlight: 'Lightweight personal finance dashboard on GitHub Pages.',
-        desc: 'Simple browser-based personal finance overview dashboard.' },
-      { rank: '#28', tier: 'C', name: 'Habit-Tracker', lang: 'HTML', pushed: '2026-09-06', category: 'Productivity',
-        github: 'https://github.com/raviattrash-pro/Habit-Tracker',
-        live: null,
-        highlight: 'Zero-database glassmorphism UI built with vanilla web tech.',
-        desc: 'Minimalistic, kid-friendly habit tracking and task app with Glassmorphism UI saving progress locally in the browser.' },
-      { rank: '#29', tier: 'C', name: 'Daily-planner-', lang: 'HTML', pushed: '2026-08-05', category: 'Productivity',
-        github: 'https://github.com/raviattrash-pro/Daily-planner-',
-        live: null,
-        highlight: 'Quick browser-based daily planning checklist.',
-        desc: 'Lightweight HTML daily planner for organizing tasks and schedules.' },
-      { rank: '#30', tier: 'C', name: 'Resume_ATS_compliant', lang: 'HTML', pushed: '2026-01-01', category: 'Career',
-        github: 'https://github.com/raviattrash-pro/Resume_ATS_compliant',
-        live: null,
-        highlight: 'January 1, 2026 — the very first repository that kicked off the entire year.',
-        desc: 'Clean, ATS-compliant HTML resume template created on New Year’s Day 2026.' },
-      { rank: '★', tier: 'C', name: 'daily_dsa', lang: 'Java', pushed: '2026-03-20', category: 'DSA Practice',
-        github: 'https://github.com/raviattrash-pro/daily_dsa',
-        live: null,
-        highlight: 'Started in 2025, actively maintained in 2026 for daily Java problem-solving consistency.',
+      // ==================== 2025 (14 repos) ====================
+      { year: 2025, rank: '#1', tier: 'S', name: 'AI-Enhanced-E-Commerce-Platform', lang: 'JavaScript', pushed: '2025-06-24', category: 'E-Commerce / AI',
+        github: GH('AI-Enhanced-E-Commerce-Platform'),
+        highlight: 'Top 2025 architecture — AI features integrated into an e-commerce platform.',
+        desc: 'AI-Enhanced E-Commerce Platform built in JavaScript.' },
+      { year: 2025, rank: '#2', tier: 'S', name: 'Stock-Trading-App', lang: 'Java', pushed: '2025-07-13', category: 'FinTech',
+        github: GH('Stock-Trading-App'),
+        highlight: 'Java trading foundation that inspired 2026’s marketpulse-terminal.',
+        desc: 'Java-based stock buy & sell trading application.' },
+      { year: 2025, rank: '#3', tier: 'A', name: 'School_Management_App', lang: 'JavaScript', pushed: '2025-12-28', category: 'EdTech',
+        github: GH('School_Management_App'), pages: GHP('School_Management_App'),
+        highlight: 'Predecessor to the 2026 full-stack VPS School ERP — live on GitHub Pages.',
+        desc: 'Student & school management web application deployed on GitHub Pages.' },
+      { year: 2025, rank: '#4', tier: 'A', name: 'spring_projects', lang: 'Java', pushed: '2025-08-21', category: 'Backend',
+        github: GH('spring_projects'),
+        highlight: 'Core Spring Boot backend experiments powering later ERP & chat apps.',
+        desc: 'Collection of Spring Boot backend projects in Java.' },
+      { year: 2025, rank: '#5', tier: 'A', name: 'daily_dsa', lang: 'Java', pushed: '2026-03-20', category: 'DSA Practice',
+        github: GH('daily_dsa'),
+        highlight: 'Cross-year consistency repo — created in 2025 & actively updated in 2026.',
         desc: 'Daily Data Structures & Algorithms practice repository in Java.' },
+      { year: 2025, rank: '#6', tier: 'A', name: 'Portfolio', lang: 'HTML', pushed: '2025-10-26', category: 'Portfolio',
+        github: GH('Portfolio'), pages: GHP('Portfolio'),
+        highlight: 'Personal developer portfolio live on GitHub Pages.',
+        desc: 'My personal portfolio website (CSS/HTML) deployed on GitHub Pages.' },
+      { year: 2025, rank: '#7', tier: 'B', name: 'Daily-DSA-Solver', lang: 'HTML', pushed: '2025-12-13', category: 'EdTech',
+        github: GH('Daily-DSA-Solver'), pages: GHP('Daily-DSA-Solver'),
+        highlight: 'Daily DSA practice tracker live on GitHub Pages.',
+        desc: 'Web-based Daily DSA Solver deployed via GitHub Pages.' },
+      { year: 2025, rank: '#8', tier: 'B', name: 'Vision-Public-School', lang: 'HTML', pushed: '2025-12-13', category: 'EdTech',
+        github: GH('Vision-Public-School'), pages: GHP('Vision-Public-School'),
+        highlight: 'School showcase site live on GitHub Pages.',
+        desc: 'Vision Public School web project hosted on GitHub Pages.' },
+      { year: 2025, rank: '#9', tier: 'B', name: 'projects_2025', lang: 'HTML', pushed: '2025-12-28', category: 'Portfolio',
+        github: GH('projects_2025'), pages: GHP('projects_2025'),
+        highlight: '2025 project showcase hub live on GitHub Pages.',
+        desc: 'Curated index page of projects built throughout 2025.' },
+      { year: 2025, rank: '#10', tier: 'B', name: 'family_album', lang: 'HTML', pushed: '2025-12-19', category: 'Personal',
+        github: GH('family_album'), pages: GHP('family_album'),
+        highlight: 'Digital family photo album live on GitHub Pages.',
+        desc: 'Interactive web family album deployed on GitHub Pages.' },
+      { year: 2025, rank: '#11', tier: 'B', name: 'family_tree', lang: 'HTML', pushed: '2025-12-19', category: 'Personal',
+        github: GH('family_tree'), pages: GHP('family_tree'),
+        highlight: 'Interactive family tree visualizer live on GitHub Pages.',
+        desc: 'Family tree web app deployed via GitHub Pages.' },
+      { year: 2025, rank: '#12', tier: 'C', name: 'My-journal', lang: 'HTML', pushed: '2025-12-19', category: 'Productivity',
+        github: GH('My-journal'), pages: GHP('My-journal'),
+        highlight: 'Personal journaling web app live on GitHub Pages.',
+        desc: 'Lightweight browser journal hosted on GitHub Pages.' },
+      { year: 2025, rank: '#13', tier: 'C', name: 'MY-DAILY-PLANNER', lang: 'HTML', pushed: '2025-12-13', category: 'Productivity',
+        github: GH('MY-DAILY-PLANNER'), pages: GHP('MY-DAILY-PLANNER'),
+        highlight: 'Early daily planner live on GitHub Pages.',
+        desc: 'My Daily Planner web app deployed on GitHub Pages.' },
+      { year: 2025, rank: '#14', tier: 'C', name: '-Marster_Archive', lang: 'HTML', pushed: '2025-12-28', category: 'Archive',
+        github: GH('-Marster_Archive'), pages: GHP('-Marster_Archive'),
+        highlight: 'Master archive page hosted on GitHub Pages.',
+        desc: 'HTML archive index hosted on GitHub Pages.' },
+
+      // ==================== 2024 (1 repo) ====================
+      { year: 2024, rank: '#1', tier: 'B', name: 'My_Rent', lang: 'HTML', pushed: '2024-05-08', category: 'Real Estate',
+        github: GH('My_Rent'), pages: GHP('My_Rent'),
+        highlight: 'Only 2024 repo — focused rental app live on GitHub Pages.',
+        desc: 'Rental management web app deployed live via GitHub Pages.' },
+
+      // ==================== 2023 (5 repos) ====================
+      { year: 2023, rank: '#1', tier: 'A', name: 'DSALGO_75Day_challange', lang: 'Java', pushed: '2025-07-02', category: 'DSA Practice',
+        github: GH('DSALGO_75Day_challange'),
+        highlight: '75-day Data Structures & Algorithms commitment — updated into 2025.',
+        desc: 'Structured 75-day DSALGO challenge repository written in Java.' },
+      { year: 2023, rank: '#2', tier: 'B', name: 'food_App', lang: 'JavaScript', pushed: '2023-12-29', category: 'FoodTech',
+        github: GH('food_App'),
+        highlight: 'End-of-year 2023 JavaScript food ordering web app.',
+        desc: 'JavaScript food ordering/browsing application.' },
+      { year: 2023, rank: '#3', tier: 'B', name: 'ExpenseTracker', lang: 'JavaScript', pushed: '2023-01-27', category: 'FinTech',
+        github: GH('ExpenseTracker'),
+        highlight: 'Early finance tracking build leading toward 2026’s fintech suite.',
+        desc: 'Personal expense tracking web application built in JavaScript.' },
+      { year: 2023, rank: '#4', tier: 'B', name: 'Resume_Builder', lang: 'JavaScript', pushed: '2023-05-06', category: 'Career',
+        github: GH('Resume_Builder'),
+        highlight: 'First resume tool — later evolved into Resume_ATS_compliant (2026).',
+        desc: 'JavaScript resume builder utility.' },
+      { year: 2023, rank: '#5', tier: 'C', name: 'javaAssignment-1', lang: 'Java', pushed: '2023-06-07', category: 'Learning',
+        github: GH('javaAssignment-1'),
+        highlight: 'Core Java assignment practice.',
+        desc: 'Java coursework & assignment repository.' },
+
+      // ==================== 2022 (7 repos) ====================
+      { year: 2022, rank: '#1', tier: 'S', name: 'HomeRent', lang: 'JavaScript', pushed: '2022-12-06', category: 'Real Estate',
+        github: GH('HomeRent'), pages: GHP('HomeRent'), live: 'https://home-rent-eta.vercel.app', liveLabel: 'Vercel Demo',
+        highlight: 'Flagship 2022 project — live on both Vercel and GitHub Pages.',
+        desc: 'Home rental full-stack frontend application paired with a Spring Boot backend.' },
+      { year: 2022, rank: '#2', tier: 'A', name: 'Backend_Of_Home_Rent-SpringBoot-', lang: 'Java', pushed: '2022-11-22', category: 'Backend',
+        github: GH('Backend_Of_Home_Rent-SpringBoot-'),
+        highlight: 'First Spring Boot REST API backend powering HomeRent.',
+        desc: 'Spring Boot backend API for the HomeRent platform.' },
+      { year: 2022, rank: '#3', tier: 'B', name: 'Bookstore', lang: 'JavaScript', pushed: '2022-11-20', category: 'E-Commerce',
+        github: GH('Bookstore'), pages: GHP('Bookstore'),
+        highlight: 'Early bookstore app deployed live on GitHub Pages.',
+        desc: 'BookStore web application deployed on GitHub Pages.' },
+      { year: 2022, rank: '#4', tier: 'B', name: 'E-commerce', lang: 'JavaScript', pushed: '2022-11-16', category: 'E-Commerce',
+        github: GH('E-commerce'), pages: GHP('E-commerce'),
+        highlight: 'First-ever repository — live on GitHub Pages since Nov 2022.',
+        desc: 'E-commerce website built in JavaScript and hosted on GitHub Pages.' },
+      { year: 2022, rank: '#5', tier: 'B', name: 'BookstoreFrontEnd', lang: 'JavaScript', pushed: '2022-11-23', category: 'E-Commerce',
+        github: GH('BookstoreFrontEnd'),
+        highlight: 'Frontend UI companion for Bookstore.',
+        desc: 'Front end implementation for the Bookstore application.' },
+      { year: 2022, rank: '#6', tier: 'C', name: 'demo', lang: 'JavaScript', pushed: '2022-11-18', category: 'Learning',
+        github: GH('demo'),
+        highlight: 'Initial sandbox repository.',
+        desc: 'Early JavaScript demo repository.' },
+      { year: 2022, rank: '#7', tier: 'C', name: 'test-repository', lang: 'Java', pushed: '2022-11-20', category: 'Learning',
+        github: GH('test-repository'),
+        highlight: 'Early Java test repo.',
+        desc: 'Testing repository for trial experiments.' },
     ];
 
     const TIER_COLORS = { S: '#fbbf24', A: '#a78bfa', B: '#38bdf8', C: '#34d399' };
     const TIER_LABELS = { S: 'S-Tier Flagship', A: 'A-Tier Product', B: 'B-Tier Build', C: 'C-Tier / Practice' };
+    const YEARS = [2026, 2025, 2024, 2023, 2022];
 
+    let activeYear = '2026';
     let activeTier = 'ALL';
     let activeLang = 'ALL';
     let query = '';
 
+    // Build year ranking strip + analytics bars
+    const yearStrip = document.getElementById('yearStrip');
+    const yearBars = document.getElementById('yearBars');
+    const yearTabs = document.getElementById('yearTabs');
+
+    const orderedYears = [2026, 2025, 2022, 2023, 2024];
+    yearStrip.innerHTML = orderedYears.map((y) => {
+      const m = YEAR_META[y];
+      const count = PROJECTS.filter((p) => p.year === y).length;
+      const pagesCount = PROJECTS.filter((p) => p.year === y && p.pages).length;
+      return `
+        <article class="year-card" style="--yc:${m.color};" data-jump-year="${y}">
+          <div>
+            <div class="year-card-top">
+              <span class="year-num">${y}</span>
+              <span class="year-rank">${m.rank}</span>
+            </div>
+            <div class="year-theme" style="margin-top:8px;">${m.theme}</div>
+            <div class="year-desc" style="margin-top:6px;">${m.summary}</div>
+          </div>
+          <div class="year-foot">
+            <span>${count} repo${count === 1 ? '' : 's'}</span>
+            <span>${pagesCount} GH Pages</span>
+          </div>
+        </article>
+      `;
+    }).join('');
+
+    yearStrip.querySelectorAll('.year-card').forEach((c) => {
+      c.addEventListener('click', () => {
+        setYear(c.dataset.jumpYear);
+        document.getElementById('projects').scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    yearBars.innerHTML = YEARS.map((y) => {
+      const n = PROJECTS.filter((p) => p.year === y).length;
+      const pct = Math.round((n / 31) * 100);
+      return `
+        <div class="bar-row">
+          <div class="bar-meta"><span>${y}</span><span class="mono" style="color:${YEAR_META[y].color};">${n} repo${n === 1 ? '' : 's'}</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:${pct}%; background:${YEAR_META[y].color};"></div></div>
+        </div>
+      `;
+    }).join('');
+
+    // Build year tabs
+    const tabItems = [...YEARS.map((y) => ({ key: String(y), label: `${y} (${PROJECTS.filter((p) => p.year === y).length})` })),
+      { key: 'ALL', label: `All Years (${PROJECTS.length})` }];
+    yearTabs.innerHTML = tabItems.map((t) =>
+      `<button class="year-tab ${t.key === activeYear ? 'active' : ''}" data-year="${t.key}">${t.label}</button>`
+    ).join('');
+
+    function setYear(yr) {
+      activeYear = yr;
+      document.querySelectorAll('.year-tab').forEach((b) => b.classList.toggle('active', b.dataset.year === yr));
+      render();
+    }
+
+    yearTabs.addEventListener('click', (e) => {
+      const btn = e.target.closest('.year-tab');
+      if (btn) setYear(btn.dataset.year);
+    });
+
     const grid = document.getElementById('projectGrid');
     const resultCount = document.getElementById('resultCount');
+    const yearBanner = document.getElementById('yearBanner');
     const searchInput = document.getElementById('searchInput');
 
     function render() {
       const q = query.trim().toLowerCase();
+      if (activeYear === 'ALL') {
+        const ghCount = PROJECTS.filter((p) => p.pages).length;
+        yearBanner.innerHTML = `<strong>All Years (2022–2026) · 58 Repositories</strong><span>${ghCount} live GitHub Pages sites · ranked inside each year</span>`;
+      } else {
+        const m = YEAR_META[Number(activeYear)];
+        const ghCount = PROJECTS.filter((p) => p.year === Number(activeYear) && p.pages).length;
+        yearBanner.innerHTML = `<strong style="color:${m.color};">${activeYear} · ${m.rank} — ${m.theme}</strong><span>${ghCount} GitHub Pages site${ghCount === 1 ? '' : 's'} · ${m.summary}</span>`;
+      }
+
       const filtered = PROJECTS.filter((p) => {
+        const yrOk = activeYear === 'ALL' || String(p.year) === activeYear;
         const tierOk = activeTier === 'ALL'
-          || (activeTier === 'LIVE' && Boolean(p.live))
+          || (activeTier === 'PAGES' && Boolean(p.pages))
+          || (activeTier === 'LIVE' && Boolean(p.pages || p.live))
           || p.tier === activeTier;
         const langOk = activeLang === 'ALL' || p.lang === activeLang;
-        const textOk = !q || `${p.name} ${p.desc} ${p.category} ${p.lang} ${p.highlight}`.toLowerCase().includes(q);
-        return tierOk && langOk && textOk;
+        const textOk = !q || `${p.name} ${p.desc} ${p.category} ${p.lang} ${p.highlight} ${p.year}`.toLowerCase().includes(q);
+        return yrOk && tierOk && langOk && textOk;
       });
 
-      resultCount.textContent = `${filtered.length} / ${PROJECTS.length} projects`;
+      resultCount.textContent = `${filtered.length} project${filtered.length === 1 ? '' : 's'}`;
 
       if (!filtered.length) {
-        grid.innerHTML = `<div class="empty">No matching projects found. Try clearing filters or searching another keyword.</div>`;
+        grid.innerHTML = `<div class="empty">No matching projects found. Try switching years or clearing filters.</div>`;
         return;
       }
 
@@ -824,13 +942,14 @@
               <div class="card-title">${p.name}</div>
               <p class="card-desc">${p.desc}</p>
               <div class="card-meta">
+                <span class="meta-pill meta-year">${p.year}</span>
                 <span class="meta-pill">${p.lang}</span>
                 <span class="meta-pill">${p.category}</span>
-                <span class="meta-pill">${p.pushed}</span>
               </div>
             </div>
             <div class="card-actions">
               <a class="btn btn-primary" href="${p.github}" target="_blank" rel="noopener" onclick="event.stopPropagation()">GitHub ↗</a>
+              ${p.pages ? `<a class="btn btn-pages" href="${p.pages}" target="_blank" rel="noopener" onclick="event.stopPropagation()">GH Pages ↗</a>` : ''}
               ${p.live ? `<a class="btn" href="${p.live}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${p.liveLabel || 'Live'} ↗</a>` : ''}
             </div>
           </article>
@@ -844,7 +963,6 @@
       });
     }
 
-    // Filters
     searchInput.addEventListener('input', (e) => { query = e.target.value; render(); });
     document.getElementById('tierFilters').addEventListener('click', (e) => {
       const btn = e.target.closest('.chip'); if (!btn) return;
@@ -857,9 +975,10 @@
       btn.classList.add('active'); activeLang = btn.dataset.lang; render();
     });
 
-    // Modal
     const backdrop = document.getElementById('modalBackdrop');
-    const closeBtn = document.getElementById('modalClose');
+    document.getElementById('modalClose').addEventListener('click', () => backdrop.classList.remove('open'));
+    backdrop.addEventListener('click', (e) => { if (e.target === backdrop) backdrop.classList.remove('open'); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') backdrop.classList.remove('open'); });
 
     function openModal(p) {
       const col = TIER_COLORS[p.tier];
@@ -868,6 +987,7 @@
       rankEl.style.color = col;
       rankEl.style.borderColor = col;
       document.getElementById('modalTier').textContent = TIER_LABELS[p.tier];
+      document.getElementById('modalYear').textContent = String(p.year);
       document.getElementById('modalTitle').textContent = p.name;
       document.getElementById('modalDesc').textContent = p.desc;
       document.getElementById('modalHighlight').textContent = `★ Highlight: ${p.highlight}`;
@@ -875,16 +995,12 @@
       document.getElementById('modalCat').textContent = p.category;
       document.getElementById('modalDate').textContent = p.pushed;
       document.getElementById('modalActions').innerHTML = `
-        <a class="btn btn-primary" href="${p.github}" target="_blank" rel="noopener">Open Repository on GitHub ↗</a>
-        ${p.live ? `<a class="btn btn-gold" href="${p.live}" target="_blank" rel="noopener">${p.liveLabel || 'Open Live Demo'} ↗</a>` : ''}
+        <a class="btn btn-primary" href="${p.github}" target="_blank" rel="noopener">Open Repository ↗</a>
+        ${p.pages ? `<a class="btn btn-pages" href="${p.pages}" target="_blank" rel="noopener">GitHub Pages ↗</a>` : ''}
+        ${p.live ? `<a class="btn btn-gold" href="${p.live}" target="_blank" rel="noopener">${p.liveLabel || 'Live Demo'} ↗</a>` : ''}
       `;
       backdrop.classList.add('open');
     }
-
-    function closeModal() { backdrop.classList.remove('open'); }
-    closeBtn.addEventListener('click', closeModal);
-    backdrop.addEventListener('click', (e) => { if (e.target === backdrop) closeModal(); });
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
 
     render();
   </script>
